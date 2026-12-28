@@ -60,3 +60,5 @@ File Sharing is based on [Pomf](http://github.com/pomf/pomf), written by Emma Le
 ## License
 
 Free software, released under the GPL-3.0 license. See `LICENSE`.
+
+<a href="https://github.com/mdrzn/file-sharing/releases"><img height="20" src="https://shieldcn.dev/github/downloads-all/mdrzn/file-sharing.svg?split=true&amp;label=downloads" alt="Release downloads"></a>
