@@ -1,4 +1,4 @@
-<h1 align="center">File Sharing</h1>
+<h1 align="center">File Sharing <a href="https://github.com/mdrzn/file-sharing/releases"><img align="right" height="20" src="https://shieldcn.dev/github/downloads-all/mdrzn/file-sharing.svg?split=true&amp;label=downloads" alt="Release downloads"></a></h1>
 
 <p align="center">A lightweight, self-hosted temporary file host. Drop a file, get a link — it disappears after a few hours.<br>
 Running at <a href="https://files.mdrzn.it"><b>files.mdrzn.it</b></a>.</p>
@@ -60,5 +60,3 @@ File Sharing is based on [Pomf](http://github.com/pomf/pomf), written by Emma Le
 ## License
 
 Free software, released under the GPL-3.0 license. See `LICENSE`.
-
-<a href="https://github.com/mdrzn/file-sharing/releases"><img height="20" src="https://shieldcn.dev/github/downloads-all/mdrzn/file-sharing.svg?split=true&amp;label=downloads" alt="Release downloads"></a>
