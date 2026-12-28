@@ -1,4 +1,4 @@
-<h1 align="center">File Sharing <a href="https://github.com/mdrzn/file-sharing/releases"><img align="right" height="20" src="https://shieldcn.dev/github/downloads-all/mdrzn/file-sharing.svg?split=true&amp;label=downloads" alt="Release downloads"></a></h1>
+<h1 align="center"><a href="https://github.com/mdrzn/file-sharing/releases"><img align="right" height="20" src="https://shieldcn.dev/github/downloads-all/mdrzn/file-sharing.svg?split=true&amp;label=downloads" alt="Release downloads"></a> <a href="README.it.md" title="Italiano"><img align="right" width="22" height="22" src="https://github.githubassets.com/images/icons/emoji/unicode/1f1ee-1f1f9.png?v8" alt="IT"></a><a href="README.md" title="English"><img align="right" width="22" height="22" src="https://github.githubassets.com/images/icons/emoji/unicode/1f1ec-1f1e7.png?v8" alt="EN"></a>&nbsp; File Sharing</h1>
 
 <p align="center">A lightweight, self-hosted temporary file host. Drop a file, get a link — it disappears after a few hours.<br>
 Running at <a href="https://files.mdrzn.it"><b>files.mdrzn.it</b></a>.</p>
